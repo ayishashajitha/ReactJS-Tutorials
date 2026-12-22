@@ -1,0 +1,292 @@
+body {
+  margin: 0;
+  padding: 30px;
+  font-family: Arial, sans-serif;
+  background-color: #f5f5fa;
+  color: #333;
+}
+
+.dashboard {
+  max-width: 800px;
+  margin: auto;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.hero h1 {
+  color: #6941c6;
+  font-size: 32px;
+}
+
+.hero h1 span {
+  color: #6941c6;
+}
+
+.hero-label {
+  color: #777;
+  font-size: 13px;
+}
+
+.hero p {
+  color: #666;
+}
+
+.control-panel {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+}
+
+.control-label {
+  font-size: 12px;
+  color: #777;
+}
+
+.control-panel h2 {
+  font-size: 22px;
+}
+
+.button-group {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.start-btn {
+  background-color: #6941c6;
+  color: white;
+}
+
+.stop-btn {
+  background-color: #e4e4e7;
+  color: #333;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.comparison-grid {
+  display: flex;
+  gap: 20px;
+}
+
+.component-card {
+  background: white;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  flex: 1;
+}
+
+.component-card h2 {
+  font-size: 21px;
+}
+
+.card-icon {
+  font-size: 28px;
+}
+
+.card-badge {
+  font-size: 11px;
+  color: #777;
+}
+
+.card-description {
+  font-size: 14px;
+  color: #666;
+}
+
+.stat-box {
+  background: #f5f5fa;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.regular-count {
+  color: #e5484d;
+}
+
+.pure-count {
+  color: #16a34a;
+}
+
+.info-panel {
+  background: white;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+.info-panel h3 {
+  color: #6941c6;
+}
+
+.info-panel p {
+  color: #666;
+  line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+  .comparison-grid {
+    flex-direction: column;
+  }
+}
+.memo-container {
+  max-width: 600px;
+  margin: 50px auto;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.memo-container h1 {
+  color: #6941c6;
+  margin-bottom: 30px;
+}
+
+.memo-box {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+.memo-box h2 {
+  color: #333;
+}
+
+.memo-box p {
+  font-size: 18px;
+}
+
+.memo-note {
+  color: #666;
+  font-size: 14px;
+}
+.refs-container {
+  max-width: 600px;
+  margin: 50px auto;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.refs-container h1 {
+  color: #6941c6;
+  margin-bottom: 30px;
+}
+
+.refs-box {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+.refs-box h2 {
+  color: #333;
+  font-size: 22px;
+}
+
+.refs-box p {
+  color: #666;
+}
+
+.refs-box input {
+  width: 80%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.refs-box input:focus {
+  outline: 2px solid #6941c6;
+}
+
+.refs-box button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: #6941c6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.refs-box button:hover {
+  background: #5532a8;
+}
+
+.refs-box h3 {
+  color: #6941c6;
+  margin-top: 20px;
+}
+.focus-container {
+  max-width: 600px;
+  margin: 50px auto;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.focus-container h1 {
+  color: #6941c6;
+  margin-bottom: 30px;
+}
+
+.focus-box {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+.focus-box h2 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.focus-box input {
+  width: 80%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.focus-box input:focus {
+  outline: 2px solid #6941c6;
+}
+
+.focus-box button {
+  display: block;
+  margin: 20px auto 0;
+  padding: 12px 25px;
+  background: #6941c6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.focus-box button:hover {
+  background: #5532a8;
+}
