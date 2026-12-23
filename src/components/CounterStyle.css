@@ -1,0 +1,73 @@
+.counter-container {
+  max-width: 750px;
+  margin: 50px auto;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.counter-container > h1 {
+  color: #6941c6;
+  margin-bottom: 30px;
+}
+
+.counter-grid {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.counter-box {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  flex: 1;
+}
+
+.counter-box h2 {
+  color: #333;
+  font-size: 22px;
+}
+
+.counter-box p {
+  color: #666;
+  font-size: 16px;
+}
+
+.counter-box h1 {
+  color: #6941c6;
+  font-size: 45px;
+  margin: 20px 0;
+}
+
+.counter-box button {
+  background: #6941c6;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.counter-box button:hover {
+  background: #5532a8;
+}
+
+.hover-area {
+  background: #ede9fe;
+  color: #6941c6;
+  padding: 15px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.hover-area:hover {
+  background: #ddd6fe;
+}
+
+@media (max-width: 600px) {
+  .counter-grid {
+    flex-direction: column;
+  }
+}

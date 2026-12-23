@@ -290,3 +290,27 @@ button:disabled {
 .focus-box button:hover {
   background: #5532a8;
 }
+.portal-container {
+  max-width: 600px;
+  margin: 50px auto;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.portal-container h1 {
+  color: #6941c6;
+}
+
+.portal-container p {
+  color: #666;
+}
+
+#portal-root {
+  text-align: center;
+  margin-top: 30px;
+  font-family: Arial, sans-serif;
+}
+
+#portal-root h1 {
+  color: #16a34a;
+}
