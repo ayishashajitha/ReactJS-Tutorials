@@ -1,21 +1,29 @@
 import React, { Component } from 'react';
-import withCounter from './withCounter';
 
 class HoverCounter extends Component {
+  constructor(props) {
+    super(props);
+
+    this.state = {
+      count: 0
+    };
+  }
+
+  incrementCount = () => {
+    this.setState(prevState => ({
+      count: prevState.count + 1
+    }));
+  };
+
   render() {
-    const { count, incrementCount, name } = this.props;
-
     return (
-      <div className="counter-box">
+      <div className="rp-card">
         <h2>Hover Counter</h2>
-
-        <p>Hello {name}!</p>
-
-        <h1>{count}</h1>
+        <h1>{this.state.count}</h1>
 
         <div
-          className="hover-area"
-          onMouseEnter={incrementCount}
+          className="rp-hover"
+          onMouseEnter={this.incrementCount}
         >
           Hover Here
         </div>
@@ -24,4 +32,4 @@ class HoverCounter extends Component {
   }
 }
 
-export default withCounter(HoverCounter, 2);
+export default HoverCounter;

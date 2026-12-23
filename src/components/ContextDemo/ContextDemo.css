@@ -1,0 +1,35 @@
+.context-page {
+  max-width: 650px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.context-page > h1 {
+  color: #6941c6;
+  font-size: 30px;
+}
+
+.context-page > p {
+  color: #666;
+  margin-bottom: 25px;
+}
+
+.context-card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  margin-top: 15px;
+}
+
+.context-card h2 {
+  color: #6941c6;
+  font-size: 20px;
+}
+
+.context-card p {
+  color: #333;
+  font-size: 18px;
+}
