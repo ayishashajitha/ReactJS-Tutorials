@@ -1,0 +1,92 @@
+.http-container {
+  max-width: 750px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+.http-container > h1 {
+  color: #6941c6;
+  text-align: center;
+}
+
+.http-container > p {
+  text-align: center;
+  color: #666;
+}
+
+.post-list {
+  display: grid;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.post-card {
+  background: white;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+
+.post-card h3 {
+  color: #6941c6;
+  margin-top: 0;
+  text-transform: capitalize;
+}
+
+.post-card p {
+  color: #555;
+  line-height: 1.6;
+}
+
+.http-error {
+  color: red !important;
+}
+
+.http-form {
+  background: white;
+  padding: 25px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  margin-top: 25px;
+}
+
+.http-form label {
+  display: block;
+  margin: 15px 0 6px;
+  font-weight: bold;
+}
+
+.http-form input,
+.http-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font: inherit;
+}
+
+.http-form textarea {
+  min-height: 100px;
+}
+
+.http-form button {
+  margin-top: 20px;
+  background: #6941c6;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.http-form button:hover {
+  background: #5532a8;
+}
+
+.http-success {
+  color: #15803d;
+  margin-top: 20px;
+}

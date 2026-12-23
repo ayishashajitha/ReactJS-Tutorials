@@ -1,16 +1,8 @@
-import ComponentA from './components/ContextDemo/ComponentA';
-import './components/ContextDemo/ContextDemo.css';
+import PostForm from './components/PostForm';
+import './components/HttpStyle.css';
 
 function App() {
-  return (
-    <div className="context-page">
-      <h1>React Tutorial #38</h1>
-
-      <p>Understanding Prop Drilling</p>
-
-      <ComponentA name="Shajj" />
-    </div>
-  );
+  return <PostForm />;
 }
 
 export default App;
